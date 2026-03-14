@@ -1,0 +1,2 @@
+# devops-ci-cd-pipeline-demo
+from flask import Flask app = Flask(__name__)  @app.route('/') def hello():     return "DevOps CI/CD Pipeline Running"  if __name__ == '__main__':     app.run()
